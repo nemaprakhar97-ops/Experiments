@@ -2,7 +2,7 @@
 
 **Know who's worth your time before you invest it.**
 
-[**Open Loopback**](https://loopback.nemaprakhar97.workers.dev) · [Project page](https://nemaprakhar97-ops.github.io/Experiments/)
+[**Open Loopback**](https://loopbackjobs.com) · [Project page](https://nemaprakhar97-ops.github.io/Experiments/)
 
 Loopback is a free, non-commercial product I designed and built for job seekers in India. It helps candidates answer two questions they rarely get straight answers to: *will this company or recruiter actually reply?* and *would I want to work for this manager?*
 
@@ -83,7 +83,7 @@ Browsing company scores is free. Detailed reviews unlock after you make one genu
 - **Own your data.** Anyone can permanently delete their account and everything they have written in one step from the privacy page.
 - **Minimal sign-in data.** Sign-in is with Google. Loopback keeps only what it needs to identify your account.
 
-Read the full [privacy policy](https://loopback.nemaprakhar97.workers.dev/privacy) and [terms](https://loopback.nemaprakhar97.workers.dev/terms).
+Read the full [privacy policy](https://loopbackjobs.com/privacy) and [terms](https://loopbackjobs.com/terms).
 
 ## How it's built (high level)
 
@@ -107,7 +107,7 @@ Loopback started as a quick prototype built with an AI site builder. I then move
 
 ## Feedback
 
-Try it at [loopback.nemaprakhar97.workers.dev](https://loopback.nemaprakhar97.workers.dev) and use the **Feedback** button inside the app. Please keep names and private interview details out of public GitHub issues.
+Try it at [loopbackjobs.com](https://loopbackjobs.com) and use the **Feedback** button inside the app. Please keep names and private interview details out of public GitHub issues.
 
 ---
 
